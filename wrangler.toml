@@ -1,0 +1,9 @@
+name = "ivorya-cafe"
+compatibility_date = "2025-02-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ivorya-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
