@@ -1,0 +1,8 @@
+# Cloudflare Pages / Workers Runtime Secrets (DO NOT COMMIT .dev.vars or .env)
+# Copy this file to .dev.vars for local Wrangler development.
+# In production, configure these in Cloudflare Dashboard -> Pages -> Settings -> Environment Variables (Encrypted).
+
+ADMIN_USERNAME="admin"
+ADMIN_PASSWORD="change-me-strong-password"
+ADMIN_SESSION_SECRET="change-me-at-least-32-chars-random-secret"
+CAFE_HOURLY_CAPACITY="20"
